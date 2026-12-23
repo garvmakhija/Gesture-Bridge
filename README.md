@@ -1,4 +1,38 @@
+<div align="center">
+
+<img width="100%" alt="Gesture Bridge" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=170&section=header&text=Gesture%20Bridge&fontSize=32&fontColor=FFFFFF&fontAlignY=40"/>
+
 # Gesture Bridge
+
+**Real-time computer vision and webhook automation**
+
+![Python](https://img.shields.io/badge/Python-0E7490?style=flat-square) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0E7490?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-0E7490?style=flat-square) ![WebRTC](https://img.shields.io/badge/WebRTC-0E7490?style=flat-square)
+
+[Developer profile](https://github.com/garvmakhija) · [Source code](https://github.com/garvmakhija/Gesture-Bridge)
+
+</div>
+
+## At a glance
+
+Real-time computer vision and webhook automation. Built with Python, MediaPipe, Streamlit, WebRTC.
+
+## System workflow
+
+```text
+Webcam
+    ↓
+hand landmarks
+    ↓
+gesture rules
+    ↓
+temporal stabilization
+    ↓
+event queue
+    ↓
+webhook
+```
+
+## Project documentation
 
 A real-time hand gesture detection and event delivery system built with Python, MediaPipe, Streamlit, WebRTC and asynchronous webhooks.
 
@@ -26,6 +60,7 @@ Gesture Bridge captures live camera frames, extracts hand landmarks, classifies 
 ## Supported Gestures
 
 | Gesture | Description |
+| --- | --- |
 | THUMBS UP | Thumb extended upward with other fingers curled |
 | THUMBS DOWN | Thumb extended downward with other fingers curled |
 | OPEN PALM | Four fingers extended |
@@ -33,3 +68,10 @@ Gesture Bridge captures live camera frames, extracts hand landmarks, classifies 
 | VICTORY | Index and middle fingers extended |
 | POINT UP | Only index finger extended |
 
+---
+
+<div align="center">
+
+**Garv Makhija** · [Explore more projects](https://github.com/garvmakhija)
+
+</div>
